@@ -8,6 +8,6 @@ the system is applicable to alll gym instructors
 --- | --- | --- | --- 
 
 
-[https://github.com/annekariuki/software-user-assistace-for-Anne/blob/main/Screenshot%20(3).png](test image)
+
 
 
